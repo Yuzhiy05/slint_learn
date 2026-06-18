@@ -1,0 +1,13 @@
+[package]
+name = "slint_learn"
+version = "0.1.0"
+edition = "2024"
+build = "build.rs" 
+
+[build-dependencies]
+slint-build = "1.15.1"
+
+[dependencies]
+slint = "1.15.1"
+
+
